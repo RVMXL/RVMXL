@@ -1,28 +1,33 @@
 [Русский](README.ru.md) | English
 
-# Hi, I'm rvmxl 👋
+# Hi, I'm RVMXL 👋
 
-Indie developer building lightweight, offline-first desktop utilities, mobile tools, and open-source software.
+Indie developer building lightweight, offline-first desktop utilities, mobile apps, and open-source tools.
 
 ### 📊 GitHub Overview
 
-![Total Stars](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
-![Total Downloads](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
-![Public Repos](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
-![Total Forks](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
-![Profile Views](https://https://komarev.com)
+![Total Stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRVMXL%2FRVMXL%2Fmain%2Fstats%2Fstars.json&style=flat-square&logo=github)
+![Total Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRVMXL%2FRVMXL%2Fmain%2Fstats%2Fdownloads.json&style=flat-square&logo=github)
+![Public Repos](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRVMXL%2FRVMXL%2Fmain%2Fstats%2Frepos.json&style=flat-square&logo=github)
+![Total Forks](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRVMXL%2FRVMXL%2Fmain%2Fstats%2Fforks.json&style=flat-square&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=RVMXL&style=flat-square&color=blueviolet)
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Projects
 
 | Project | Description | Downloads |
 | :--- | :--- | :--- |
-| **[FileAnvil](https://https://github.com)** | Universal offline file converter (PDF tools, FFmpeg media, Pandoc docs, Cyrillic OCR) | ![Downloads](https://img.shields.io/github/downloads/rvmxl/FileAnvil/total?style=flat-square) |
-| **[LinkShift](https://https://github.com)** | Windows GUI for safe folder migration & symbolic links (`mklink` + C: drive cache scanner) | ![Downloads](https://img.shields.io/github/downloads/rvmxl/LinkShift/total?style=flat-square) |
-| **[DocGen](https://https://github.com)** | Offline legal & everyday document generator (`.docx` / `.pdf`) | ![Downloads](https://img.shields.io/github/downloads/rvmxl/DocGen/total?style=flat-square) |
-| **[SmartFridge-Chef](https://https://github.com)** | Product expiration tracker & weekly meal planner | ![Downloads](https://img.shields.io/github/downloads/rvmxl/SmartFridge-Chef/total?style=flat-square) |
-| **[WarpScoutGUI-AWG](https://https://github.com)** | Desktop GUI utility for network & Warp configuration | ![Downloads](https://img.shields.io/github/downloads/rvmxl/WarpScoutGUI-AWG/total?style=flat-square) |
+| **[WarpScoutGUI-AWG](https://github.com/RVMXL/WarpScoutGUI-AWG)** | Desktop GUI (Neutralinojs) for `warpscout` CLI — scan WARP endpoints & generate configs | ![Downloads](https://img.shields.io/github/downloads/RVMXL/WarpScoutGUI-AWG/total?style=flat-square) |
+| **[FileAnvil](https://github.com/RVMXL/FileAnvil)** | Cross-platform desktop app: local PDF24 tools, FFmpeg GUI, document converter & offline OCR | ![Downloads](https://img.shields.io/github/downloads/RVMXL/FileAnvil/total?style=flat-square) |
+| **[LinkShift](https://github.com/RVMXL/LinkShift)** | Scan symlinks and junctions on your disks and safely move heavy folders (`mklink` GUI) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/LinkShift/total?style=flat-square) |
+| **[Student-AutoAlarm](https://github.com/RVMXL/Student-AutoAlarm)** | Automatically sets alarms in the stock clock app based on university class schedules | ![Downloads](https://img.shields.io/github/downloads/RVMXL/Student-AutoAlarm/total?style=flat-square) |
+| **[SmartFridge-Chef](https://github.com/RVMXL/SmartFridge-Chef)** | Offline food expiry tracking (barcode & receipt OCR, local push reminders) and meal planner | ![Downloads](https://img.shields.io/github/downloads/RVMXL/SmartFridge-Chef/total?style=flat-square) |
+| **[DocGen](https://github.com/RVMXL/DocGen)** | Legal & everyday document generator: applications, lawsuits, complaints & powers of attorney | ![Downloads](https://img.shields.io/github/downloads/RVMXL/DocGen/total?style=flat-square) |
+| **[malcrypt](https://github.com/RVMXL/malcrypt)** | Cyberpunk-styled text & file encryption executed inside a real Malbolge virtual machine | ![Downloads](https://img.shields.io/github/downloads/RVMXL/malcrypt/total?style=flat-square) |
+| **[Sicnorp](https://github.com/RVMXL/Sicnorp)** | Humorous VoIP calls: the Sicnorp button reroutes your call into absurd excuse scenarios | ![Downloads](https://img.shields.io/github/downloads/RVMXL/Sicnorp/total?style=flat-square) |
+| **[OmniAlch](https://github.com/RVMXL/OmniAlch)** | Endless mystical alchemy puzzle: combine 2–5 elements with upgradeable crafting slots | ![Downloads](https://img.shields.io/github/downloads/RVMXL/OmniAlch/total?style=flat-square) |
+| **[HumNote](https://github.com/RVMXL/HumNote)** | Mental dictaphone for melodies: hum a tune to get notes, a piano roll & MIDI export | ![Downloads](https://img.shields.io/github/downloads/RVMXL/HumNote/total?style=flat-square) |
 
 ---
 
@@ -34,7 +39,7 @@ Indie developer building lightweight, offline-first desktop utilities, mobile to
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
 ---
 
