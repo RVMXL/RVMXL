@@ -6,11 +6,11 @@
 
 ### 📊 Статистика GitHub
 
-![Всего звёзд](hxxps://img.shields.io/endpoint?url=hxxps://https://githubusercontent.com)
-![Всего скачиваний](hxxps://img.shields.io/endpoint?url=hxxps://https://githubusercontent.com)
-![Публичные репозитории](hxxps://img.shields.io/endpoint?url=hxxps://https://githubusercontent.com)
-![Всего форков](hxxps://img.shields.io/endpoint?url=hxxps://https://githubusercontent.com)
-![Просмотры профиля](hxxps://https://komarev.com)
+![Всего звёзд](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
+![Всего скачиваний](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
+![Публичные репозитории](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
+![Всего форков](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
+![Просмотры профиля](https://https://komarev.com)
 
 ---
 
@@ -18,23 +18,23 @@
 
 | Проект | Описание | Скачивания |
 | :--- | :--- | :--- |
-| **[FileAnvil](hxxps://https://github.com)** | Универсальный офлайн-конвертер файлов (инструменты PDF, FFmpeg, Pandoc, кириллический OCR) | ![Скачивания](hxxps://img.shields.io/github/downloads/rvmxl/FileAnvil/total?style=flat-square) |
-| **[LinkShift](hxxps://https://github.com)** | GUI для Windows: безопасный перенос папок и создание симлинков (`mklink` + сканер кэшей диска C) | ![Скачивания](hxxps://img.shields.io/github/downloads/rvmxl/LinkShift/total?style=flat-square) |
-| **[DocGen](hxxps://https://github.com)** | Офлайн-генератор юридических и бытовых документов (`.docx` / `.pdf`) | ![Скачивания](hxxps://img.shields.io/github/downloads/rvmxl/DocGen/total?style=flat-square) |
-| **[SmartFridge-Chef](hxxps://https://github.com)** | Трекер сроков годности продуктов и планировщик меню на неделю | ![Скачивания](hxxps://img.shields.io/github/downloads/rvmxl/SmartFridge-Chef/total?style=flat-square) |
-| **[WarpScoutGUI-AWG](hxxps://https://github.com)** | Десктопная GUI-утилита для настройки сети и Warp | ![Скачивания](hxxps://img.shields.io/github/downloads/rvmxl/WarpScoutGUI-AWG/total?style=flat-square) |
+| **[FileAnvil](https://https://github.com)** | Универсальный офлайн-конвертер файлов (инструменты PDF, FFmpeg, Pandoc, кириллический OCR) | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/FileAnvil/total?style=flat-square) |
+| **[LinkShift](https://https://github.com)** | GUI для Windows: безопасный перенос папок и создание симлинков (`mklink` + сканер кэшей диска C) | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/LinkShift/total?style=flat-square) |
+| **[DocGen](https://https://github.com)** | Офлайн-генератор юридических и бытовых документов (`.docx` / `.pdf`) | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/DocGen/total?style=flat-square) |
+| **[SmartFridge-Chef](https://https://github.com)** | Трекер сроков годности продуктов и планировщик меню на неделю | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/SmartFridge-Chef/total?style=flat-square) |
+| **[WarpScoutGUI-AWG](https://https://github.com)** | Десктопная GUI-утилита для настройки сети и Warp | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/WarpScoutGUI-AWG/total?style=flat-square) |
 
 ---
 
 ### 🛠 Стек технологий
 
-![Python](hxxps://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](hxxps://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Dart](hxxps://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Flutter](hxxps://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![JavaScript](hxxps://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](hxxps://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![GitHub Actions](hxxps://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 
 ---
 
