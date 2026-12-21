@@ -21,7 +21,7 @@ jobs:
           python3 - << 'EOF'
           import json, os, urllib.request
 
-          user = "rvmxl"
+          user = "RVMXL"
           headers = {
               "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
               "Accept": "application/vnd.github+json"
@@ -41,7 +41,7 @@ jobs:
                   page += 1
               return items
 
-          repos = get_all(f"https://https://github.com{user}/repos?type=owner")
+          repos = get_all(f"https://api.github.com/users/{user}/repos?type=owner")
           public_repos = [r for r in repos if not r.get("private")]
 
           total_stars = sum(r.get("stargazers_count", 0) for r in public_repos)
@@ -49,7 +49,7 @@ jobs:
           total_downloads = 0
 
           for repo in public_repos:
-              releases = get_all(f"https://https://github.com{user}/{repo['name']}/releases")
+              releases = get_all(f"https://api.github.com/repos/{user}/{repo['name']}/releases")
               for rel in releases:
                   for asset in rel.get("assets", []):
                       total_downloads += asset.get("download_count", 0)
@@ -68,8 +68,8 @@ jobs:
 
       - name: Commit updated stats
         run: |
-          git config user.name "rvmxl"
-          git config user.email "rvmxl@https://github.com"
+          git config user.name "RVMXL"
+          git config user.email "RVMXL@users.noreply.github.com"
           git add stats/*.json
           git diff --staged --quiet || git commit -m "chore: update profile stats"
           git push
