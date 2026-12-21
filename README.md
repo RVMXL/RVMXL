@@ -22,7 +22,6 @@ Indie developer building lightweight, offline-first desktop utilities, mobile to
 | **[LinkShift](hxxps://https://github.com)** | Windows GUI for safe folder migration & symbolic links (`mklink` + C: drive cache scanner) | ![Downloads](hxxps://img.shields.io/github/downloads/rvmxl/LinkShift/total?style=flat-square) |
 | **[DocGen](hxxps://https://github.com)** | Offline legal & everyday document generator (`.docx` / `.pdf`) | ![Downloads](hxxps://img.shields.io/github/downloads/rvmxl/DocGen/total?style=flat-square) |
 | **[SmartFridge-Chef](hxxps://https://github.com)** | Product expiration tracker & weekly meal planner | ![Downloads](hxxps://img.shields.io/github/downloads/rvmxl/SmartFridge-Chef/total?style=flat-square) |
-| **[HumNote](hxxps://https://github.com)** | Voice melody recorder with pitch detection & MIDI export | ![Downloads](hxxps://img.shields.io/github/downloads/rvmxl/HumNote/total?style=flat-square) |
 | **[WarpScoutGUI-AWG](hxxps://https://github.com)** | Desktop GUI utility for network & Warp configuration | ![Downloads](hxxps://img.shields.io/github/downloads/rvmxl/WarpScoutGUI-AWG/total?style=flat-square) |
 
 ---
