@@ -1,40 +1,45 @@
 Русский | [English](README.md)
 
-# Привет, я rvmxl 👋
+# Привет, я RVMXL 👋
 
 Независимый разработчик. Создаю лёгкие офлайн-утилиты для ПК, мобильные приложения и инструменты с открытым исходным кодом.
 
 ### 📊 Статистика GitHub
 
-![Всего звёзд](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
-![Всего скачиваний](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
-![Публичные репозитории](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
-![Всего форков](https://img.shields.io/endpoint?url=https://https://githubusercontent.com)
-![Просмотры профиля](https://https://komarev.com)
+![Всего звёзд](https://img[dot]shields[dot]io/endpoint?url=https%3A%2F%2Fraw[dot]githubusercontent[dot]com%2FRVMXL%2FRVMXL%2Fmain%2Fstats%2Fstars.json&style=flat-square&logo=github)
+![Всего скачиваний](https://img[dot]shields[dot]io/endpoint?url=https%3A%2F%2Fraw[dot]githubusercontent[dot]com%2FRVMXL%2FRVMXL%2Fmain%2Fstats%2Fdownloads.json&style=flat-square&logo=github)
+![Публичные репозитории](https://img[dot]shields[dot]io/endpoint?url=https%3A%2F%2Fraw[dot]githubusercontent[dot]com%2FRVMXL%2FRVMXL%2Fmain%2Fstats%2Frepos.json&style=flat-square&logo=github)
+![Всего форков](https://img[dot]shields[dot]io/endpoint?url=https%3A%2F%2Fraw[dot]githubusercontent[dot]com%2FRVMXL%2FRVMXL%2Fmain%2Fstats%2Fforks.json&style=flat-square&logo=github)
+![Просмотры профиля](https://komarev[dot]com/ghpvc/?username=RVMXL&style=flat-square&color=blueviolet)
 
 ---
 
-### 🚀 Избранные проекты
+### 🚀 Проекты
 
 | Проект | Описание | Скачивания |
 | :--- | :--- | :--- |
-| **[FileAnvil](https://https://github.com)** | Универсальный офлайн-конвертер файлов (инструменты PDF, FFmpeg, Pandoc, кириллический OCR) | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/FileAnvil/total?style=flat-square) |
-| **[LinkShift](https://https://github.com)** | GUI для Windows: безопасный перенос папок и создание симлинков (`mklink` + сканер кэшей диска C) | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/LinkShift/total?style=flat-square) |
-| **[DocGen](https://https://github.com)** | Офлайн-генератор юридических и бытовых документов (`.docx` / `.pdf`) | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/DocGen/total?style=flat-square) |
-| **[SmartFridge-Chef](https://https://github.com)** | Трекер сроков годности продуктов и планировщик меню на неделю | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/SmartFridge-Chef/total?style=flat-square) |
-| **[WarpScoutGUI-AWG](https://https://github.com)** | Десктопная GUI-утилита для настройки сети и Warp | ![Скачивания](https://img.shields.io/github/downloads/rvmxl/WarpScoutGUI-AWG/total?style=flat-square) |
+| **[WarpScoutGUI-AWG](https://github[dot]com/RVMXL/WarpScoutGUI-AWG)** | Десктопный GUI (Neutralinojs) для `warpscout` CLI — сканирование WARP-эндпоинтов и генерация конфигов | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/WarpScoutGUI-AWG/total?style=flat-square) |
+| **[FileAnvil](https://github[dot]com/RVMXL/FileAnvil)** | Кроссплатформенный комбайн: локальный PDF24, GUI для FFmpeg, конвертер документов и офлайн OCR | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/FileAnvil/total?style=flat-square) |
+| **[LinkShift](https://github[dot]com/RVMXL/LinkShift)** | Поиск симлинков и безопасный перенос тяжёлых папок на другой диск с оставлением ссылки (`mklink` GUI) | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/LinkShift/total?style=flat-square) |
+| **[Student-AutoAlarm](https://github[dot]com/RVMXL/Student-AutoAlarm)** | Автоматическая установка будильников в стоковые часы Android по расписанию пар университета | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/Student-AutoAlarm/total?style=flat-square) |
+| **[SmartFridge-Chef](https://github[dot]com/RVMXL/SmartFridge-Chef)** | Офлайн-трекер сроков годности продуктов (штрих-коды, OCR чеков, пуши) и планировщик меню | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/SmartFridge-Chef/total?style=flat-square) |
+| **[DocGen](https://github[dot]com/RVMXL/DocGen)** | Генератор юридических и бытовых документов: заявления, иски, жалобы, доверенности и формы | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/DocGen/total?style=flat-square) |
+| **[malcrypt](https://github[dot]com/RVMXL/malcrypt)** | Киберпанк-шифратор текста и файлов с криптографическим ядром на реальной виртуальной машине Malbolge | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/malcrypt/total?style=flat-square) |
+| **[Sicnorp](https://github[dot]com/RVMXL/Sicnorp)** | Юмористическая VoIP-звонилка с кнопкой «Сыклонить» и рулеткой абсурдных сценариев отмазки | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/Sicnorp/total?style=flat-square) |
+| **[OmniAlch](https://github[dot]com/RVMXL/OmniAlch)** | Бесконечная алхимическая головоломка: скрещивание 2–5 элементов и прокачка алтаря крафта | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/OmniAlch/total?style=flat-square) |
+| **[HumNote](https://github[dot]com/RVMXL/HumNote)** | Ментальный диктофон мелодий: напевайте мотив и получайте ноты, Piano Roll и экспорт в MIDI | ![Скачивания](https://img[dot]shields[dot]io/github/downloads/RVMXL/HumNote/total?style=flat-square) |
 
 ---
 
 ### 🛠 Стек технологий
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Python](https://img[dot]shields[dot]io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kotlin](https://img[dot]shields[dot]io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Dart](https://img[dot]shields[dot]io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img[dot]shields[dot]io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![JavaScript](https://img[dot]shields[dot]io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img[dot]shields[dot]io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Jetpack Compose](https://img[dot]shields[dot]io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
 ---
 
