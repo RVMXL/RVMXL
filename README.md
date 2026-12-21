@@ -39,9 +39,9 @@ Indie developer building lightweight, offline-first desktop utilities, mobile to
 
 ---
 
-## Support
+### 💖 Support
 
-If you find this project useful, you can support the developer:
+If you find my tools useful, you can support further development:
 
 * **USDT (TRC-20):** `TCq2uVAyJXj8nhA9vZuE1PPMCVq7zVKUo6`
 * **TON / USDT (TON):** `UQCgJWZwDLIZ9DTHslrPIFtrx1grTxR1I9Hm1hlnnlVtkTnG`
