@@ -1,0 +1,75 @@
+name: Update Profile Stats
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Collect stars and release downloads
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, urllib.request
+
+          user = "rvmxl"
+          headers = {
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "Accept": "application/vnd.github+json"
+          }
+
+          def get_all(url):
+              items = []
+              page = 1
+              while True:
+                  sep = "&" if "?" in url else "?"
+                  req = urllib.request.Request(f"{url}{sep}per_page=100&page={page}", headers=headers)
+                  with urllib.request.urlopen(req) as r:
+                      data = json.loads(r.read().decode())
+                  if not data:
+                      break
+                  items.extend(data)
+                  page += 1
+              return items
+
+          repos = get_all(f"https://https://github.com{user}/repos?type=owner")
+          public_repos = [r for r in repos if not r.get("private")]
+
+          total_stars = sum(r.get("stargazers_count", 0) for r in public_repos)
+          total_forks = sum(r.get("forks_count", 0) for r in public_repos)
+          total_downloads = 0
+
+          for repo in public_repos:
+              releases = get_all(f"https://https://github.com{user}/{repo['name']}/releases")
+              for rel in releases:
+                  for asset in rel.get("assets", []):
+                      total_downloads += asset.get("download_count", 0)
+
+          os.makedirs("stats", exist_ok=True)
+          badges = {
+              "stars.json": {"schemaVersion": 1, "label": "Total Stars", "message": str(total_stars), "color": "gold"},
+              "downloads.json": {"schemaVersion": 1, "label": "Total Downloads", "message": str(total_downloads), "color": "brightgreen"},
+              "repos.json": {"schemaVersion": 1, "label": "Public Repos", "message": str(len(public_repos)), "color": "blue"},
+              "forks.json": {"schemaVersion": 1, "label": "Total Forks", "message": str(total_forks), "color": "orange"}
+          }
+          for filename, payload in badges.items():
+              with open(f"stats/{filename}", "w", encoding="utf-8") as f:
+                  json.dump(payload, f)
+          EOF
+
+      - name: Commit updated stats
+        run: |
+          git config user.name "rvmxl"
+          git config user.email "rvmxl@https://github.com"
+          git add stats/*.json
+          git diff --staged --quiet || git commit -m "chore: update profile stats"
+          git push
