@@ -28,6 +28,7 @@ Indie developer building lightweight, offline-first desktop utilities, mobile ap
 | **[Sicnorp](https://github.com/RVMXL/Sicnorp)** | Humorous VoIP calls: the Sicnorp button reroutes your call into absurd excuse scenarios | ![Downloads](https://img.shields.io/github/downloads/RVMXL/Sicnorp/total?style=flat-square) |
 | **[OmniAlch](https://github.com/RVMXL/OmniAlch)** | Endless mystical alchemy puzzle: combine 2–5 elements with upgradeable crafting slots | ![Downloads](https://img.shields.io/github/downloads/RVMXL/OmniAlch/total?style=flat-square) |
 | **[HumNote](https://github.com/RVMXL/HumNote)** | Mental dictaphone for melodies: hum a tune to get notes, a piano roll & MIDI export | ![Downloads](https://img.shields.io/github/downloads/RVMXL/HumNote/total?style=flat-square) |
+| **[Antiyeah](https://github.com/RVMXL/Antiyeah)** | game | ![Downloads](https://img.shields.io/github/downloads/RVMXL/Antiyeah/total?style=flat-square) |
 
 ---
 
