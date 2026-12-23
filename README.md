@@ -16,19 +16,19 @@ Indie developer building lightweight, offline-first desktop utilities, mobile ap
 
 ### 🚀 Projects
 
-| Project | Description | Downloads |
-| :--- | :--- | :--- |
-| **[WarpScoutGUI-AWG](https://github.com/RVMXL/WarpScoutGUI-AWG)** | Desktop GUI (Neutralinojs) for `warpscout` CLI — scan WARP endpoints & generate configs | ![Downloads](https://img.shields.io/github/downloads/RVMXL/WarpScoutGUI-AWG/total?style=flat-square) |
-| **[FileAnvil](https://github.com/RVMXL/FileAnvil)** | Cross-platform desktop app: local PDF24 tools, FFmpeg GUI, document converter & offline OCR | ![Downloads](https://img.shields.io/github/downloads/RVMXL/FileAnvil/total?style=flat-square) |
-| **[LinkShift](https://github.com/RVMXL/LinkShift)** | Scan symlinks and junctions on your disks and safely move heavy folders (`mklink` GUI) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/LinkShift/total?style=flat-square) |
-| **[Student-AutoAlarm](https://github.com/RVMXL/Student-AutoAlarm)** | Automatically sets alarms in the stock clock app based on university class schedules | ![Downloads](https://img.shields.io/github/downloads/RVMXL/Student-AutoAlarm/total?style=flat-square) |
-| **[SmartFridge-Chef](https://github.com/RVMXL/SmartFridge-Chef)** | Offline food expiry tracking (barcode & receipt OCR, local push reminders) and meal planner | ![Downloads](https://img.shields.io/github/downloads/RVMXL/SmartFridge-Chef/total?style=flat-square) |
-| **[DocGen](https://github.com/RVMXL/DocGen)** | Legal & everyday document generator: applications, lawsuits, complaints & powers of attorney | ![Downloads](https://img.shields.io/github/downloads/RVMXL/DocGen/total?style=flat-square) |
-| **[malcrypt](https://github.com/RVMXL/malcrypt)** | Cyberpunk-styled text & file encryption executed inside a real Malbolge virtual machine | ![Downloads](https://img.shields.io/github/downloads/RVMXL/malcrypt/total?style=flat-square) |
-| **[Sicnorp](https://github.com/RVMXL/Sicnorp)** | Humorous VoIP calls: the Sicnorp button reroutes your call into absurd excuse scenarios | ![Downloads](https://img.shields.io/github/downloads/RVMXL/Sicnorp/total?style=flat-square) |
-| **[OmniAlch](https://github.com/RVMXL/OmniAlch)** | Endless mystical alchemy puzzle: combine 2–5 elements with upgradeable crafting slots | ![Downloads](https://img.shields.io/github/downloads/RVMXL/OmniAlch/total?style=flat-square) |
-| **[HumNote](https://github.com/RVMXL/HumNote)** | Mental dictaphone for melodies: hum a tune to get notes, a piano roll & MIDI export | ![Downloads](https://img.shields.io/github/downloads/RVMXL/HumNote/total?style=flat-square) |
-| **[Antiyeah](https://github.com/RVMXL/Antiyeah)** | game | ![Downloads](https://img.shields.io/github/downloads/RVMXL/Antiyeah/total?style=flat-square) |
+| Project | Description | Stars | Downloads / Live |
+| :--- | :--- | :--- | :--- |
+| **[WarpScoutGUI-AWG](https://github.com/RVMXL/WarpScoutGUI-AWG)** | Desktop GUI (Neutralinojs) for `warpscout` CLI — scan WARP endpoints & generate configs | ![Stars](https://img.shields.io/github/stars/RVMXL/WarpScoutGUI-AWG?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/WarpScoutGUI-AWG/total?style=flat-square) |
+| **[AntiYeah](https://github.com/RVMXL/AntiYeah)** | Turn-based hexagonal strategy inspired by Antiyoy with P2P WebRTC lobbies & LAN/Radmin multiplayer | ![Stars](https://img.shields.io/github/stars/RVMXL/AntiYeah?style=flat-square) | [![Play](https://img.shields.io/badge/GitHub_Pages-Play-success?style=flat-square&logo=github)](https://rvmxl.github.io/AntiYeah/) |
+| **[FileAnvil](https://github.com/RVMXL/FileAnvil)** | Cross-platform desktop app: local PDF24 tools, FFmpeg GUI, document converter & offline OCR | ![Stars](https://img.shields.io/github/stars/RVMXL/FileAnvil?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/FileAnvil/total?style=flat-square) |
+| **[LinkShift](https://github.com/RVMXL/LinkShift)** | Scan symlinks and junctions on your disks and safely move heavy folders (`mklink` GUI) | ![Stars](https://img.shields.io/github/stars/RVMXL/LinkShift?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/LinkShift/total?style=flat-square) |
+| **[Student-AutoAlarm](https://github.com/RVMXL/Student-AutoAlarm)** | Automatically sets alarms in the stock clock app based on university class schedules | ![Stars](https://img.shields.io/github/stars/RVMXL/Student-AutoAlarm?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/Student-AutoAlarm/total?style=flat-square) |
+| **[SmartFridge-Chef](https://github.com/RVMXL/SmartFridge-Chef)** | Offline food expiry tracking (barcode & receipt OCR, local push reminders) and meal planner | ![Stars](https://img.shields.io/github/stars/RVMXL/SmartFridge-Chef?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/SmartFridge-Chef/total?style=flat-square) |
+| **[DocGen](https://github.com/RVMXL/DocGen)** | Legal & everyday document generator: applications, lawsuits, complaints & powers of attorney | ![Stars](https://img.shields.io/github/stars/RVMXL/DocGen?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/DocGen/total?style=flat-square) |
+| **[malcrypt](https://github.com/RVMXL/malcrypt)** | Cyberpunk-styled text & file encryption executed inside a real Malbolge virtual machine | ![Stars](https://img.shields.io/github/stars/RVMXL/malcrypt?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/malcrypt/total?style=flat-square) |
+| **[Sicnorp](https://github.com/RVMXL/Sicnorp)** | Humorous VoIP calls: the Sicnorp button reroutes your call into absurd excuse scenarios | ![Stars](https://img.shields.io/github/stars/RVMXL/Sicnorp?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/Sicnorp/total?style=flat-square) |
+| **[OmniAlch](https://github.com/RVMXL/OmniAlch)** | Endless mystical alchemy puzzle: combine 2–5 elements with upgradeable crafting slots | ![Stars](https://img.shields.io/github/stars/RVMXL/OmniAlch?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/OmniAlch/total?style=flat-square) |
+| **[HumNote](https://github.com/RVMXL/HumNote)** | Mental dictaphone for melodies: hum a tune to get notes, a piano roll & MIDI export | ![Stars](https://img.shields.io/github/stars/RVMXL/HumNote?style=flat-square) | ![Downloads](https://img.shields.io/github/downloads/RVMXL/HumNote/total?style=flat-square) |
 
 ---
 
